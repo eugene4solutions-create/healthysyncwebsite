@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="title">HealthSync TCM | 白石恒鑫医馆</title>
+    <meta name="description"
+        content="HealthSync TCM clinic in White Rock, BC. Dr. Cai Chen specializes in pain management, bi syndrome, and internal medicine.">
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Noto+Serif+SC:wght@300;400;600;700&family=Playfair+Display:wght@400;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav id="navbar" class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <span class="logo-zh" data-i18n="logo_zh">恒鑫医馆</span>
+                <span class="logo-en" data-i18n="logo_en">HealthSync TCM</span>
+            </a>
+            <div class="nav-links">
+                <a href="index.html#about" class="nav-link" data-i18n="nav_about">About Us</a>
+                <a href="index.html#specialties" class="nav-link" data-i18n="nav_specialties">Specialties</a>
+                <a href="diagnosis.html" class="nav-link" data-i18n="nav_diagnosis">Self-Diagnosis Tool</a>
+                <a href="index.html#contact" class="nav-link" data-i18n="nav_contact">Contact</a>
+                <button id="langToggle" class="lang-btn">中文</button>
+            </div>
+            <!-- Mobile Menu Toggle -->
+            <button class="menu-toggle" aria-label="Toggle Menu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+        <!-- Mobile Nav Menu -->
+        <div class="mobile-menu">
+            <a href="index.html#about" class="mobile-link" data-i18n="nav_about">About Us</a>
+            <a href="index.html#specialties" class="mobile-link" data-i18n="nav_specialties">Specialties</a>
+            <a href="diagnosis.html" class="mobile-link" data-i18n="nav_diagnosis">Self-Diagnosis Tool</a>
+            <a href="index.html#contact" class="mobile-link" data-i18n="nav_contact">Contact</a>
+            <button id="langToggleMobile" class="lang-btn-mobile">中文</button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="home">
+        <div class="hero-bg" style="background-image: url('assets/images/hero_bg.png');"></div>
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h1 class="fade-in-up" data-i18n="hero_title">Restoring Balance & Harmony</h1>
+            <p class="fade-in-up delay-1" data-i18n="hero_subtitle">Expert Traditional Chinese Medicine in White Rock,
+                BC</p>
+            <div class="hero-actions fade-in-up delay-2">
+                <a href="#contact" class="btn btn-primary" data-i18n="hero_cta">Book an Appointment</a>
+                <a href="diagnosis.html" class="btn btn-secondary" data-i18n="hero_cta_diag"
+                    style="margin-left: 1rem; color: var(--white); border-color: var(--white); padding: 1rem 2rem;">Try
+                    AI Diagnosis</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image fade-in-up">
+                    <img src="assets/images/doctor_portrait_final.jpg" alt="Cai Chen">
+                    <div class="experience-badge" data-i18n="years_experience">Decades of Experience</div>
+                </div>
+                <div class="about-text fade-in-up delay-1">
+                    <h2 class="section-title" data-i18n="about_title">Meet Dr. Cai Chen</h2>
+                    <p class="subtitle" data-i18n="dr_title">Registered TCM Practitioner</p>
+                    <p data-i18n="about_desc_1">With a profound understanding of Traditional Chinese Medicine, Dr. Cai
+                        Chen (51) brings extensive clinical experience to HealthSync TCM. His approach combines ancient
+                        wisdom with modern diagnostic methods to provide holistic, patient-centered care.</p>
+                    <p data-i18n="about_desc_2">He specializes in diagnosing and treating complex conditions, focusing
+                        on the root cause rather than just alleviating symptoms. Whether it's chronic pain or internal
+                        imbalances, Dr. Chen is committed to guiding you on your path to optimal wellness.</p>
+                    <ul class="credentials">
+                        <li><i class="fas fa-check-circle"></i> <span data-i18n="cred_1">Expert in Pulse and Tongue
+                                Diagnosis</span></li>
+                        <li><i class="fas fa-check-circle"></i> <span data-i18n="cred_2">Personalized Treatment
+                                Plans</span></li>
+                        <li><i class="fas fa-check-circle"></i> <span data-i18n="cred_3">Compassionate Patient
+                                Care</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Specialties Section -->
+    <section id="specialties" class="section bg-light">
+        <div class="container">
+            <div class="section-header center fade-in-up">
+                <h2 class="section-title" data-i18n="specialties_title">Our Specialties</h2>
+                <div class="divider"></div>
+                <p class="section-subtitle" data-i18n="specialties_subtitle">Comprehensive treatments for a variety of
+                    conditions</p>
+            </div>
+
+            <div class="cards-grid">
+                <!-- Card 1 -->
+                <div class="service-card glass-panel fade-in-up">
+                    <div class="card-icon">
+                        <i class="fas fa-spa"></i>
+                    </div>
+                    <div class="card-content">
+                        <h3 data-i18n="spec_1_title">Pain Management (痛证)</h3>
+                        <p data-i18n="spec_1_desc">Effective relief for chronic and acute pain, including back pain,
+                            neck tension, migraines, and sports injuries using targeted acupuncture techniques.</p>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="service-card glass-panel fade-in-up delay-1">
+                    <div class="card-icon">
+                        <i class="fas fa-bone"></i>
+                    </div>
+                    <div class="card-content">
+                        <h3 data-i18n="spec_2_title">Bi Syndrome (痹证)</h3>
+                        <p data-i18n="spec_2_desc">Holistic treatment for joint pain, arthritis, rheumatism, and
+                            numbness caused by obstruction of Qi and blood flow.</p>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="service-card glass-panel fade-in-up delay-2">
+                    <div class="card-icon">
+                        <i class="fas fa-heartbeat"></i>
+                    </div>
+                    <div class="card-content">
+                        <h3 data-i18n="spec_3_title">Internal Medicine (内科)</h3>
+                        <p data-i18n="spec_3_desc">Balancing the body's internal systems to address digestive issues,
+                            insomnia, stress, fatigue, and hormonal imbalances.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Clinic Environment Section -->
+    <section class="section clinic-env">
+        <div class="container">
+            <div class="clinic-banner fade-in-up">
+                <img src="assets/images/clinic_interior.png" alt="Clinic Interior" class="clinic-img">
+                <div class="banner-content glass-panel-dark">
+                    <h2 data-i18n="clinic_title">A Healing Environment</h2>
+                    <p data-i18n="clinic_desc">Step into our serene, thoughtfully designed clinic space. We prioritize
+                        your comfort and tranquility from the moment you arrive.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Footer -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-info">
+                    <a href="#" class="footer-logo">
+                        <span class="logo-zh" data-i18n="logo_zh">恒鑫医馆</span>
+                        <span class="logo-en" data-i18n="logo_en">HealthSync TCM</span>
+                    </a>
+                    <p class="footer-desc" data-i18n="footer_slogan">Your journey to restored balance begins here.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-weixin"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-contact">
+                    <h4 data-i18n="contact_title">Contact Us</h4>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span data-i18n="address">White Rock, BC, Canada</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <span>(604) 555-0198</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>info@healthsynctcm.ca</span>
+                    </div>
+                </div>
+
+                <div class="footer-hours">
+                    <h4 data-i18n="hours_title">Business Hours</h4>
+                    <ul>
+                        <li><span data-i18n="day_mon_fri">Mon - Fri:</span> <span>9:00 AM - 6:00 PM</span></li>
+                        <li><span data-i18n="day_sat">Saturday:</span> <span>10:00 AM - 4:00 PM</span></li>
+                        <li><span data-i18n="day_sun">Sunday:</span> <span data-i18n="closed">Closed</span></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 HealthSync TCM | 恒鑫医馆. <span data-i18n="all_rights">All rights reserved.</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="title_diag">TCM Intelligent Diagnosis | HealthSync TCM</title>
+    <meta name="description"
+        content="Use our interactive AI-powered Traditional Chinese Medicine diagnostic tool to find potential syndromes and acupuncture recommendations.">
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Noto+Serif+SC:wght@300;400;600;700&family=Playfair+Display:wght@400;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="diagnosis.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav id="navbar" class="navbar scrolled">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-zh" data-i18n="logo_zh">恒鑫医馆</span>
+                <span class="logo-en" data-i18n="logo_en">HealthSync TCM</span>
+            </a>
+            <div class="nav-links">
+                <a href="index.html#about" class="nav-link" data-i18n="nav_about">About Us</a>
+                <a href="index.html#specialties" class="nav-link" data-i18n="nav_specialties">Specialties</a>
+                <a href="diagnosis.html" class="nav-link active" data-i18n="nav_diagnosis">Self-Diagnosis Tool</a>
+                <a href="index.html#contact" class="nav-link" data-i18n="nav_contact">Contact</a>
+                <button id="langToggle" class="lang-btn">中文</button>
+            </div>
+            <!-- Mobile Menu Toggle -->
+            <button class="menu-toggle" aria-label="Toggle Menu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+        <!-- Mobile Nav Menu -->
+        <div class="mobile-menu">
+            <a href="index.html#about" class="mobile-link" data-i18n="nav_about">About Us</a>
+            <a href="index.html#specialties" class="mobile-link" data-i18n="nav_specialties">Specialties</a>
+            <a href="diagnosis.html" class="mobile-link active" data-i18n="nav_diagnosis">Self-Diagnosis Tool</a>
+            <a href="index.html#contact" class="mobile-link" data-i18n="nav_contact">Contact</a>
+            <button id="langToggleMobile" class="lang-btn-mobile">中文</button>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="diagnosis-section section">
+        <div class="container">
+            <div class="section-header center pt-5">
+                <h1 class="section-title text-gradient" data-i18n="diag_page_title">Intelligent TCM Diagnosis</h1>
+                <div class="divider"></div>
+                <p class="section-subtitle" data-i18n="diag_page_subtitle">Answer a few systematic questions based on
+                    TCM "Ten Inquiries" to discover your personalized Syndrome Differentiation and recommended
+                    Acupuncture points.</p>
+            </div>
+
+            <!-- Wizard Framework -->
+            <div class="wizard-container glass-panel">
+
+                <!-- Progress Indicator -->
+                <div class="wizard-progress">
+                    <div class="step active" id="indicator-1">
+                        <div class="step-circle"><i class="fas fa-user-md"></i></div>
+                        <div class="step-label" data-i18n="step_1">Primary Complaint</div>
+                    </div>
+                    <div class="progress-line"></div>
+                    <div class="step" id="indicator-2">
+                        <div class="step-circle"><i class="fas fa-list-ul"></i></div>
+                        <div class="step-label" data-i18n="step_2">Accompanying Symptoms</div>
+                    </div>
+                    <div class="progress-line"></div>
+                    <div class="step" id="indicator-3">
+                        <div class="step-circle"><i class="fas fa-bed"></i></div>
+                        <div class="step-label" data-i18n="step_3">Sleep & Emotion</div>
+                    </div>
+                    <div class="progress-line"></div>
+                    <div class="step" id="indicator-4">
+                        <div class="step-circle"><i class="fas fa-utensils"></i></div>
+                        <div class="step-label" data-i18n="step_4">Diet & Digestion</div>
+                    </div>
+                    <div class="progress-line"></div>
+                    <div class="step" id="indicator-5">
+                        <div class="step-circle"><i class="fas fa-thermometer-half"></i></div>
+                        <div class="step-label" data-i18n="step_5">Chills & Fever</div>
+                    </div>
+                    <div class="progress-line"></div>
+                    <div class="step" id="indicator-6">
+                        <div class="step-circle"><i class="fas fa-file-medical-alt"></i></div>
+                        <div class="step-label" data-i18n="step_6">Diagnosis</div>
+                    </div>
+                </div>
+
+                <!-- Dynamic Content Container -->
+                <div class="wizard-content-area" id="wizard-content">
+                    <!-- Dynamic form sections injected here via JS -->
+                </div>
+
+                <!-- Global Disclaimer -->
+                <div class="disclaimer-note mt-4">
+                    <p><i class="fas fa-exclamation-triangle"></i> <span data-i18n="disclaimer">Disclaimer: This tool is
+                            for educational and informational purposes only and does not substitute professional medical
+                            advice or consultation. Please consult Dr. Cai Chen or a qualified healthcare provider for
+                            an accurate diagnosis.</span></p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-info">
+                    <a href="index.html" class="footer-logo">
+                        <span class="logo-zh" data-i18n="logo_zh">恒鑫医馆</span>
+                        <span class="logo-en" data-i18n="logo_en">HealthSync TCM</span>
+                    </a>
+                    <p class="footer-desc" data-i18n="footer_slogan">Your journey to restored balance begins here.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-weixin"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-contact">
+                    <h4 data-i18n="contact_title">Contact Us</h4>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span data-i18n="address">White Rock, BC, Canada</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <span>(604) 555-0198</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>info@healthsynctcm.ca</span>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 HealthSync TCM | 恒鑫医馆. <span data-i18n="all_rights">All rights reserved.</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Use common script and dedicated diagnosis script -->
+    <script src="script.js"></script>
+    <script src="diagnosis.js"></script>
+</body>
+
+</html>
